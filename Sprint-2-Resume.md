@@ -1,5 +1,5 @@
 # SPECS
-All specs can be found at [the SCRUM page](https://scrum.ieti.cat/scrum/projecte/13#sprint-53), you can also check the the SCRUM board [here](https://github.com/JesusSePe/UnDefined-DESKTOP/projects/1)
+All specs can be found at [the SCRUM page](https://scrum.ieti.cat/scrum/projecte/13#sprint-53), you can also check the the SCRUM board [here](https://github.com/JesusSePe/UnDefined/projects/1)
 
 ## SPECS DONE:
 ### Create 3 independent GitHub repositories
