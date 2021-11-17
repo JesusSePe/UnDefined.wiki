@@ -26,4 +26,4 @@ This project is about creating a Kahoot-like Java program, using Java Swing as a
 * Android API level 30 (^Android 5.0)
 
 # Check the progress!
-* [Sprint 1](https://github.com/JesusSePe/UnDefined-DESKTOP/wiki/Sprint-1-Resume)
+* [Sprint 2](https://github.com/JesusSePe/UnDefined/wiki/Sprint-2-Resume)
