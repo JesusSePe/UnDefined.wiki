@@ -1,8 +1,8 @@
 # What is this?
 Welcome traveller, and thanks for asking. This is a super-duper interesting Kahoot-inspired project made by the UnDefined group, conformed by:
-* [ladyangel1981](https://github.com/ladyangel1981)
-* [PolTellJove](https://github.com/PolTellJove)
 * [JesusSePe](https://github.com/JesusSePe)
+* [PolTellJove](https://github.com/PolTellJove)
+* [ladyangel1981](https://github.com/ladyangel1981)
 
 # Okay, but... What is about?
 This project is about creating a Kahoot-like Java program, using Java Swing as a GUI in desktop, Android Java for mobile client, and LipeRMI to connect both dektop and client to the server!
