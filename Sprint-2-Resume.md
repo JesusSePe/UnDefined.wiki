@@ -2,46 +2,33 @@
 All specs can be found at [the SCRUM page](https://scrum.ieti.cat/scrum/projecte/13#sprint-53), you can also check the the SCRUM board [here](https://github.com/JesusSePe/UnDefined/projects/1)
 
 ## SPECS DONE:
-### Create 3 independent GitHub repositories
 
-* [DESKTOP Repository](https://github.com/JesusSePe/UnDefined-DESKTOP)
-* [LIBRARY Repository](https://github.com/JesusSePe/UnDefined-LIB)
-* [APP Repository](https://github.com/JesusSePe/UnDefined-APP)
+### DESKTOP: Create Kadamm's creator screen.
 
-### Each member must at least, make 2 commits
+### APP/USER: Register the user's nickname in the private area of the application.
 
-* [Commits in Desktop (main)](https://github.com/JesusSePe/UnDefined-DESKTOP/commits/main)
-* [Commits in Lib (main)](https://github.com/JesusSePe/UnDefined-LIB/commits/main)
-* [Commits in App (main)](https://github.com/JesusSePe/UnDefined-APP/commits/main)
-
-### Design the Database
-![DB design](https://media.discordapp.net/attachments/905812784468615209/907778116640968744/MySQL_Model.mwb.png)
-
-
-### APP: Load the mobile app with 3 tabs (bottom)
-
-
-### APP: Design the connect tab
-
-
-### DESKTOP: On load, read the XML config file.
-
-### LIB: Hibernate implementation with DAO design
-
-### DESKTOP/LOGIN: Create a login window
-
-### DESKTOP/KAHOOTS: Create the Kahoots management window.
+### APP/CONNECTION: Inform the user if the server is available by doing a connection test to the server (PING).
 
 ## SPECS TO REVIEW:
 
-### DESKTOP/ERRORS: Create a component to control erros:
-
 ## SPECS IN PROGRESS:
 
-### DESKTOP/LOGIN: Check wrong login.
+### DESKTOP/PLAY: Check wrong login.
+
+### DESKTOP/LOGIN: Control success login.
+
+### DESKTOP/PLAY: Customize play's button to turn on waiting room's screen.
+
+### DESKTOP/WAITING ROOM: Create a waiting room's screen.
 
 ## PRODUCT BACKLOG:
 
-### APP/CONNECTION: Ping to server
+### DESKTOP/ERRORS: Create error management component.
 
-### DESKTOP/LOGIN: Control success login
+### DESKTOP/KAHOOTS: Check correct creation of Kahoot's questions.
+
+### DESKTOP/WAITING ROOM: Update list each time a player joins.
+
+### DESKTOP/COUNTDOWN: Create a waiting room's countdown.
+
+### DESKTOP/COMPETITION: Create competition's screen.
