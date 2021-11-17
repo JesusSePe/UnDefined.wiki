@@ -9,7 +9,6 @@ All specs can be found at [the SCRUM page](https://scrum.ieti.cat/scrum/projecte
 
 ### APP/CONNECTION: Inform the user if the server is available by doing a connection test to the server (PING).
 
-
 ## SPECS TO REVIEW:
 
 ## SPECS IN PROGRESS:
