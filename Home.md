@@ -9,7 +9,7 @@ This project is about creating a Kahoot-like Java program, using Java Swing as a
 
 # Sounds cool! Which technologies do you use?
 
-## DEKTOP
+## DESKTOP
 
 * Java Swing
 * Eclipse Window Builder
