@@ -84,3 +84,26 @@ Si no tenemos GitHub Desktop ni Visual Studio, nos tocará solucionar arreglar l
 | <<<<<<< HEAD     | Inicio de conflicto   | El código de nuestra rama.               |
 | =======          | Fin de nuestro código | Código que intentamos traer con el merge.|
 | >>>>>>> branch-a | Fin del conflicto     | Código que no entra en conflicto.        |
+
+
+Una vez resuelto el merge, habrá que ejecutar:
+* `git add .`
+* `git commit -m "mensaje de commit"`
+
+> Dejo aquí una guía de GitHub con más información sobre [cómo solventar merge errors](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/addressing-merge-conflicts/resolving-a-merge-conflict-using-the-command-line).
+
+
+# Git Submodules
+Los submódulos de Git nos permiten añadir un repositorio dentro de otro. Esto nos permite poder modificar un repositorio, y que al actualizar, recuperar los cambios en el resto de repositorios dónde se encuentre. A demás, los submódulos se pueden tratar cómo repositorios independientes, aunque a la hora de añadirlos, actualizar el contenido y realizar ciertas acciones tendremos que utilizar comandos específicos.
+
+
+| Comando                                 | Acción                                                  |
+| --------------------------------------- |:-------------------------------------------------------:|
+| git submodule add url path_to_submodule | Crear un submódulo en el path indicado                  |
+| git submodule init                      | Iniciar el submódulo y traer el código                  |
+| git submodule update                    | Hace pull del submódulo                                 |
+| git clone --recurse-submodules          | Hace clone de un proyecto, y init de los submódulos     |
+| git pull --recurse-submodules           | Hace pull del repositorio actual y los submódulos       |
+| git submodule update --recursive        | Hace pull de todos los submódulos (pero no del proyecto)|
+
+* [Más información sobre submódulos en git (English)](https://gist.github.com/gitaarik/8735255)
