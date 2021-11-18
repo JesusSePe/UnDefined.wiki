@@ -9,18 +9,18 @@ This project is about creating a Kahoot-like Java program, using Java Swing as a
 
 # Sounds cool! Which technologies do you use?
 
-## DESKTOP
+## [DESKTOP](https://github.com/ladyangel1981/Kadam)
 
 * Java Swing
 * Eclipse Window Builder
-## LIB
+## [LIB](https://github.com/JesusSePe/UnDefined-LIB)
 
 * Maven
 * Hibernate
 * MySQL (_Database_)
 * LipeRMI
 
-## APP
+## [APP](https://github.com/JesusSePe/UnDefined-APP)
 * Android Studio
 * LipeRMI for Android
 * Android API level 30 (^Android 5.0)
