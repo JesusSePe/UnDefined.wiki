@@ -59,7 +59,7 @@ Una vez hayamos acabado, vamos a subir nuestro código a nuestra rama:
 | git pull                                | Traer el código de nuestra rama                         | Traemos el código de nuestra rama por si alguien hubiese publicado algún cambio en ella. En principio no hace falta, pero no está de más tener precaución.|
 | git add .                               | Guardar los cambios en git                              | Le decimos a git que registre los nuevos cambios|
 | git commit -m "commit message"          | Almacena los cambios en un "paquete"                    | Git almacena todos los grupos de cambios en commits|
-| git push origin dev-[nombre             | Publicamos y hacemos oficiales nuestros cambios         | Con esto subimos los cambios a GitHub |
+| git push origin dev-[nombre]            | Publicamos y hacemos oficiales nuestros cambios         | Con esto subimos los cambios a GitHub |
 
 > No siempre se tiene que hacer push después de un commit. Se pueden hacer primero varios commits y por ejemplo, al final del día hacer el push. Esto dependerá de la especificación, si alguien del equipo necesita ese código, etc.
 
