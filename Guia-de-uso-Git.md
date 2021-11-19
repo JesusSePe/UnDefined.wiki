@@ -49,6 +49,20 @@ Git nos permite crear ramas en nuestros repositorios. Las ramas permiten separar
 
 * incidencias -> Esta rama siempre estará al día con main. Se utiliza para en caso de que aparezca un error en producción, trabajar directamente sobre este código (sin tocar producción). Una vez solventada la incidencia, el código se subirá directamente a main (producción), prepro e integracion. 
 
+# Subiendo contenido a nuestra rama
+git por defecto utiliza la rama main para trabajar, pero nosotros no vamos a trabajar directamente sobre esta rama, si no sobre la nuestra de desarrollo. Por ello, el primer comando que vamos a ejecutar antes de empezar a trabajar es `git checkout dev-[nombre]` para así poder asegurarnos de que vamos a trabajar en la rama adecuada.
+
+Una vez hayamos acabado, vamos a subir nuestro código a nuestra rama:
+
+| Comando                                 | Acción                                                  | Motivo      |
+| --------------------------------------- |---------------------------------------------------------|-------------|
+| git pull                                | Traer el código de nuestra rama                         | Traemos el código de nuestra rama por si alguien hubiese publicado algún cambio en ella. En principio no hace falta, pero no está de más tener precaución.|
+| git add .                               | Guardar los cambios en git                              | Le decimos a git que registre los nuevos cambios|
+| git commit -m "commit message"          | Almacena los cambios en un "paquete"                    | Git almacena todos los grupos de cambios en commits|
+| git push origin dev-[nombre             | Publicamos y hacemos oficiales nuestros cambios         | Con esto subimos los cambios a GitHub |
+
+> No siempre se tiene que hacer push después de un commit. Se pueden hacer primero varios commits y por ejemplo, al final del día hacer el push. Esto dependerá de la especificación, si alguien del equipo necesita ese código, etc.
+
 # Las subidas a integración
 Hemos acabado una nueva especificación. Ahora queremos subirla a integración. ¿Qué hay que hacer?
 
