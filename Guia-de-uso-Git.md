@@ -121,3 +121,15 @@ Los submódulos de Git nos permiten añadir un repositorio dentro de otro. Esto 
 | git submodule update --recursive        | Hace pull de todos los submódulos (pero no del proyecto)|
 
 * [Más información sobre submódulos en git (English)](https://gist.github.com/gitaarik/8735255)
+
+# Otras funciones interesantes de git
+## Git Stash
+Git te permite guardar tus cambios de forma temporal en una rama. Por ejemplo, si estás trabajando en una rama, y repentinamente tienes que cambiar de rama. Tendrías dos opciones, o hacer un commit, o deshacer los cambios. Con stash, guardas los cambios **sin hacer commit**. Por lo que puedes cambiar tranquilamente de rama, trabajar en ella, y recuperar tus cambios al volver. 
+* `git stash`: Guarda tus cambios en una rama sin hacer commit
+* `git stash pop`: Recupera tus cambios de un stash
+
+[Más información sobre git stash](https://www.atlassian.com/es/git/tutorials/saving-changes/git-stash#re-applying-your-stashed-changes)
+
+## git status
+Git status te informa del estado actual del repositorio. Especialmente útil cuando no recuerdas bien si has realizado un commit, o si has hecho `git add .` pero no `git commit`, o si tienes varios commits pero aún no has hecho push, etc.
+
