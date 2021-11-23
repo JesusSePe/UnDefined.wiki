@@ -75,7 +75,7 @@ Hemos acabado una nueva especificación. Ahora queremos subirla a integración. 
 
 `git checkout integracion` (Nos movemos de rama y vamos a integracion)
 `git pull` (Traemos todos los cambios que hay en remoto)
-`git merge dev-[nombre] (Traemos todo el código de nuestra rama)
+`git merge dev-[nombre]` (Traemos todo el código de nuestra rama)
 
 > La razón por la que primero hacemos merge de integración a nuestra rama y después al revés, es porque si hay algún problema, dejaríamos la rama de integración en un estado en el cual nuestros compañeros no podrán trabajar ni subir código. Siempre es preferible echar atrás el código de una persona a hacerlo con el trabajo de todos. A demás, de esta forma no machacamos los cambios de nuestros compañeros.
 
