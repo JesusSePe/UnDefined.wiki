@@ -66,7 +66,8 @@ Una vez hayamos acabado, vamos a subir nuestro código a nuestra rama:
 # Las subidas a integración
 Hemos acabado una nueva especificación. Ahora queremos subirla a integración. ¿Qué hay que hacer?
 
-1. Vamos a bajarnos primero de todo el código que tenemos en integración, y avisaremos a nuestros compañeros para que no suban nada nuevo. Para bajar el código a nuestra rama, tendremos que hacer un merge.
+1. Vamos a bajarnos primero de todo el código que tenemos en integración, y avisaremos a nuestros compañeros para que no suban nada nuevo. Para bajar el código a nuestra rama, tendremos que hacer un merge, pero primero vamos a actualizar todo.
+`git pull`
 
 `git merge integracion`
 
