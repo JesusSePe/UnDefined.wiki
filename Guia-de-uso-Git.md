@@ -49,6 +49,16 @@ Git nos permite crear ramas en nuestros repositorios. Las ramas permiten separar
 
 * incidencias -> Esta rama siempre estará al día con main. Se utiliza para en caso de que aparezca un error en producción, trabajar directamente sobre este código (sin tocar producción). Una vez solventada la incidencia, el código se subirá directamente a main (producción), prepro e integracion. 
 
+# Clonar un repositorio
+No siempre vamos a empezar nosotros un repositorio desde cero, la mayoría de veces vamos a empezar a trabajar sobre uno ya existente. Por ello, vamos a explicar cómo clonar un repositorio.
+1. Vamos a la carpeta dónde queremos guardar el nuevo repositorio. (En el caso de GitHub Desktop tendremos que poner la dirección en el popup que nos aparece)
+
+2. Realizamos el comando `git clone [url-repositorio]` (En el caso de GitHub desktop sólo hay que introducir la url en el popup)
+
+3. git creará dentro de la carpeta actual una nueva carpeta con el nombre del repositorio. Dentro de esta estará todo el proyecto.
+
+> Friendly reminder: Por defecto git clona la rama de master. Si queremos cambiar de rama, tendremos que hacer `git checkout [nombre_rama]`.
+
 # Subiendo contenido a nuestra rama
 git por defecto utiliza la rama main para trabajar, pero nosotros no vamos a trabajar directamente sobre esta rama, si no sobre la nuestra de desarrollo. Por ello, el primer comando que vamos a ejecutar antes de empezar a trabajar es `git checkout dev-[nombre]` para así poder asegurarnos de que vamos a trabajar en la rama adecuada.
 
@@ -132,5 +142,7 @@ Git te permite guardar tus cambios de forma temporal en una rama. Por ejemplo, s
 [Más información sobre git stash](https://www.atlassian.com/es/git/tutorials/saving-changes/git-stash#re-applying-your-stashed-changes)
 
 ## git status
-Git status te informa del estado actual del repositorio. Especialmente útil cuando no recuerdas bien si has realizado un commit, o si has hecho `git add .` pero no `git commit`, o si tienes varios commits pero aún no has hecho push, etc.
+Git status te informa del estado actual del repositorio. Especialmente útil cuando no recuerdas bien si has realizado un commit, o si has hecho `git add .` pero no `git commit`, o si tienes varios commits pero aún no has hecho push, etc. 
+
+Git status también nos informa sobre en qué rama estamos trabajando, lo cuál es muy útil para no subir código a la rama equivocada.
 
