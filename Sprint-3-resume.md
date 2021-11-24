@@ -9,9 +9,9 @@ All specs can be found at [the SCRUM page](https://scrum.ieti.cat/scrum/projecte
 
 ## SPECS DONE:
 
-### DESKTOP/COMPTE_ENRERA: Countdown on Desktop when starting a game
-
 ### [Git guide](https://github.com/JesusSePe/UnDefined/wiki/Guia-de-uso-Git)
+
+### DESKTOP/COMPTE_ENRERA: Countdown on Desktop when starting a game
 
 ### PRESENTATION
 
