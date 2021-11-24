@@ -13,7 +13,6 @@ All specs can be found at [the SCRUM page](https://scrum.ieti.cat/scrum/projecte
 
 ### DESKTOP/COMPTE_ENRERA: Countdown on Desktop when starting a game
 
-
 ### APP/CONNEXIÓ: Change lights to green when there's a open Kahoot.
 
 ### APP/REGISTRE: Try to register every 3 seconds. Send username, and control if the sent username is already in use.
@@ -23,6 +22,9 @@ All specs can be found at [the SCRUM page](https://scrum.ieti.cat/scrum/projecte
 ### DESKTOP/SALA_ESPERA: Design waiting room.
 
 ### DESKTOP/CONCURS: Design the Questions view.
+
+
+### DESKTOP/KAHOOTS: Can't save a question if it doesn't have at least 2 questions, one of them correct.
 
 ### PRESENTATION
 
@@ -34,7 +36,7 @@ All specs can be found at [the SCRUM page](https://scrum.ieti.cat/scrum/projecte
 
 ### DESKTOP/SALA_ESPERA: The connected users list is updated every time a user connects.
 
-### DESKTOP/KAHOOTS: Can't save a question if it doesn't have at least 2 questions, one of them correct.
+### APP/POLL: Make a POLL call every 2" until getting next's question data.
 
 ## PRODUCT BACKLOG:
 
@@ -43,5 +45,3 @@ All specs can be found at [the SCRUM page](https://scrum.ieti.cat/scrum/projecte
 ### APP/CONCURS: Highlight user's answer, and send it to the server.
 
 ### APP/CONCURS: Display options when timeout finishes.
-
-### APP/POLL: Make a POLL call every 2" until getting next's question data.
