@@ -13,19 +13,20 @@ All specs can be found at [the SCRUM page](https://scrum.ieti.cat/scrum/projecte
 
 ### DESKTOP/COMPTE_ENRERA: Countdown on Desktop when starting a game
 
-### PRESENTATION
-
-## SPECS TO REVIEW:
-
-### DESKTOP/CONCURS: Design the Questions view.
-
-### DESKTOP/SALA_ESPERA: Design waiting room.
 
 ### APP/CONNEXIÓ: Change lights to green when there's a open Kahoot.
 
 ### APP/REGISTRE: Try to register every 3 seconds. Send username, and control if the sent username is already in use.
 
 ### APP/CONNEXIÓ: Show an error message if username already exists.
+
+### DESKTOP/SALA_ESPERA: Design waiting room.
+
+### DESKTOP/CONCURS: Design the Questions view.
+
+### PRESENTATION
+
+## SPECS TO REVIEW:
 
 ## SPECS IN PROGRESS:
 
