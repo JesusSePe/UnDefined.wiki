@@ -4,7 +4,9 @@ Por lo general vamos a necesitar crear un repositorio para nuestro código cuand
 
 1. Vamos a inicializar git en local. Es decir, vamos a hacer que git se instale en nuestro proyecto y empiece a registrar todos los cambios que hacemos.
 
-```git init```
+```
+git init
+```
 
 2. Git por lo general, controlará TODOS los cambios que hagamos. Esto no siempre es bueno. Por ejemplo, no queremos que se publiquen ciertos datos confidenciales como podrían ser el acceso a la base de datos, o cierta información de la estructura del proyecto. Para solventar este problema, existen los archivos .gitignore. Estos informan a git de qué archivos NO debe controlar. Ahora bien, cada proyecto necesitará un archivo diferente, por ello mi recomendación es buscar en internet una estructura adecuada. Pero esto es una guía muy útil, así que adjuntaremos un repositorio dónde ya nos han hecho el trabajo de crear nuestros .gitignore
 
