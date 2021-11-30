@@ -1,0 +1,2 @@
+# What is this?
+This game consists of correctly answering a set of questions and in the shortest possible time. In order to assess their performance by the players, there has been created a method to try to score their participation fairly and appropriately.
