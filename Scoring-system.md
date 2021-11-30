@@ -1,7 +1,7 @@
 # What is this?
 This game consists of correctly answering a set of questions and in the shortest possible time. 
 
-In order to assess the performance of the players, there has been created a method to try to score their participation fairly and appropriately.
+In order to assess the performance of the players, there has been created a method to score their participation fairly and appropriately.
 
 # How does it work?
 When a question is shown, a counter starts to run until it reaches 0. In this time, the player is able to press an answer.
