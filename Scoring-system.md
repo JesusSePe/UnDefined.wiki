@@ -11,4 +11,8 @@ When a question is shown, a counter starts to run until it reaches 0. In this ti
 
 As the questions go by, each player's score for each question is added to its individual record.
 
-When all the questions are over, the final classification will be arranged based on the total points achieved by each player, being the one with the most points the winner of the game.
+# Who wins?
+
+When all the questions are over, the final classification will be arranged based on the total points achieved by each player. 
+
+Therefore, the one with the most points will be the winner of the game.
