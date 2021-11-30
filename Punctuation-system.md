@@ -9,6 +9,6 @@ When a question is shown, a counter starts to run until it reaches 0. In this ti
 * If the answer pressed is incorrect, the score that the player will get for that question will be 0 points.
 * If the answer pressed is correct, the player will get 500 points in addition to a bonus for the time taken to answer.   This bonus added is calculated as follows: 1000 - (miliseconds taken to answer / total question timeout seconds).
 
-As the questions go by, each player's score for each question is added to their individual record.
+As the questions go by, each player's score for each question is added to its individual record.
 
 When all the questions are over, the final classification will be arranged based on the total points achieved by each player, being the one with the most points the winner of the game.
