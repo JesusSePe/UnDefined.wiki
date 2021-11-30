@@ -6,7 +6,7 @@ In order to assess the performance of the players, there has been created a meth
 # How does it work?
 When a question is shown, a counter starts to run until it reaches 0. In this time, the player is able to press an answer.
 
-* If the answer pressed is incorrect, the score that the player will get for that question will be 0 points.
+* If no answer has been pressed or the answer pressed is incorrect, the score that the player will get for that question will be 0 points.
 * If the answer pressed is correct, the player will get 500 points in addition to a bonus for the time taken to answer.   This bonus added is calculated as follows: 1000 - (miliseconds taken to answer / total question timeout seconds).
 
 As the questions go by, each player's score for each question is added to its individual record.
